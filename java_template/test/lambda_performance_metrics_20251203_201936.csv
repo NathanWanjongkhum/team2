@@ -1,0 +1,226 @@
+Processor,Image_Size,Run_Number,Latency_Seconds,Handler,Input_Filename,Output_Filename,AWS_Response_Metadata
+ChatGPT_S3ImageProcessor,10kb_image.jpg,1,2.235530519,process_image_resize,10kb_image.jpg,10kb_image_ChatGPT_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,10kb_image.jpg,2,.854856904,process_image_resize,10kb_image.jpg,10kb_image_ChatGPT_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,10kb_image.jpg,3,.949509802,process_image_resize,10kb_image.jpg,10kb_image_ChatGPT_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,10kb_image.jpg,4,.870727883,process_image_resize,10kb_image.jpg,10kb_image_ChatGPT_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,10kb_image.jpg,5,.809816396,process_image_resize,10kb_image.jpg,10kb_image_ChatGPT_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,100kb_image.jpg,1,.858467661,process_image_resize,100kb_image.jpg,100kb_image_ChatGPT_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,100kb_image.jpg,2,.978748096,process_image_resize,100kb_image.jpg,100kb_image_ChatGPT_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,100kb_image.jpg,3,.928887176,process_image_resize,100kb_image.jpg,100kb_image_ChatGPT_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,100kb_image.jpg,4,.712698202,process_image_resize,100kb_image.jpg,100kb_image_ChatGPT_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,100kb_image.jpg,5,.717672725,process_image_resize,100kb_image.jpg,100kb_image_ChatGPT_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,5mb_image.jpg,1,.718240011,process_image_resize,5mb_image.jpg,5mb_image_ChatGPT_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,5mb_image.jpg,2,.782551475,process_image_resize,5mb_image.jpg,5mb_image_ChatGPT_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,5mb_image.jpg,3,.810926811,process_image_resize,5mb_image.jpg,5mb_image_ChatGPT_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,5mb_image.jpg,4,.920127679,process_image_resize,5mb_image.jpg,5mb_image_ChatGPT_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+ChatGPT_S3ImageProcessor,5mb_image.jpg,5,.810669212,process_image_resize,5mb_image.jpg,5mb_image_ChatGPT_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,10kb_image.jpg,1,1.943333841,process_image_resize,10kb_image.jpg,10kb_image_Gemini_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,10kb_image.jpg,2,1.050127042,process_image_resize,10kb_image.jpg,10kb_image_Gemini_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,10kb_image.jpg,3,.885117277,process_image_resize,10kb_image.jpg,10kb_image_Gemini_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,10kb_image.jpg,4,.832111254,process_image_resize,10kb_image.jpg,10kb_image_Gemini_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,10kb_image.jpg,5,.791078492,process_image_resize,10kb_image.jpg,10kb_image_Gemini_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,100kb_image.jpg,1,.812581049,process_image_resize,100kb_image.jpg,100kb_image_Gemini_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,100kb_image.jpg,2,.811334757,process_image_resize,100kb_image.jpg,100kb_image_Gemini_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,100kb_image.jpg,3,.817490767,process_image_resize,100kb_image.jpg,100kb_image_Gemini_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,100kb_image.jpg,4,.810670898,process_image_resize,100kb_image.jpg,100kb_image_Gemini_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,100kb_image.jpg,5,.715771071,process_image_resize,100kb_image.jpg,100kb_image_Gemini_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,5mb_image.jpg,1,.909912546,process_image_resize,5mb_image.jpg,5mb_image_Gemini_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,5mb_image.jpg,2,.720877603,process_image_resize,5mb_image.jpg,5mb_image_Gemini_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,5mb_image.jpg,3,.698855823,process_image_resize,5mb_image.jpg,5mb_image_Gemini_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,5mb_image.jpg,4,.708231468,process_image_resize,5mb_image.jpg,5mb_image_Gemini_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Gemini_S3ImageProcessor,5mb_image.jpg,5,1.237670280,process_image_resize,5mb_image.jpg,5mb_image_Gemini_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,10kb_image.jpg,1,1.833818354,process_image_resize,10kb_image.jpg,10kb_image_Claude_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,10kb_image.jpg,2,1.018226124,process_image_resize,10kb_image.jpg,10kb_image_Claude_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,10kb_image.jpg,3,.916673616,process_image_resize,10kb_image.jpg,10kb_image_Claude_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,10kb_image.jpg,4,.809677958,process_image_resize,10kb_image.jpg,10kb_image_Claude_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,10kb_image.jpg,5,.917561810,process_image_resize,10kb_image.jpg,10kb_image_Claude_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,100kb_image.jpg,1,.917992326,process_image_resize,100kb_image.jpg,100kb_image_Claude_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,100kb_image.jpg,2,.809259475,process_image_resize,100kb_image.jpg,100kb_image_Claude_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,100kb_image.jpg,3,.699468085,process_image_resize,100kb_image.jpg,100kb_image_Claude_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,100kb_image.jpg,4,.834274610,process_image_resize,100kb_image.jpg,100kb_image_Claude_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,100kb_image.jpg,5,.723572083,process_image_resize,100kb_image.jpg,100kb_image_Claude_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,5mb_image.jpg,1,.693738263,process_image_resize,5mb_image.jpg,5mb_image_Claude_run_1_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,5mb_image.jpg,2,.714577371,process_image_resize,5mb_image.jpg,5mb_image_Claude_run_2_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,5mb_image.jpg,3,.812962216,process_image_resize,5mb_image.jpg,5mb_image_Claude_run_3_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,5mb_image.jpg,4,.806884293,process_image_resize,5mb_image.jpg,5mb_image_Claude_run_4_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
+Claude_S3ImageProcessor,5mb_image.jpg,5,.919818992,process_image_resize,5mb_image.jpg,5mb_image_Claude_run_5_1024x1024.png,"{
+    "StatusCode": 200,
+    "FunctionError": "Unhandled",
+    "ExecutedVersion": "$LATEST"
+}"
