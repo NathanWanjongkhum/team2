@@ -7,11 +7,22 @@
 
 Everything else is set to defualt.
 
+S3ImageProcessor: Gemini
+ImageProcessor: ChatGPT
+s3_image_processing: Claude
+
+## S3 Bucket settings
+
+`AWS Region`: US East (Ohio) us-east-2
+`Bucket Name`: team2-test-images
+
+Everything else is set to defualt.
+
 ## Manual Edits
 
 1) Added `package lambda;` to all java files
 
-2) Added the awssdk by ChatGPT output
+2) Added the awssdk by Claude output
 
 ```xml
 <dependencies>

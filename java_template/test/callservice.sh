@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # --- CONFIGURATION BLOCK ---
-NUM_RUNS=5              # Run 1 is cold start
+NUM_RUNS=1             # Run 1 is cold start
 REGION="us-east-2"
 TARGET_HANDLER="process_image_resize"
 NEW_WIDTH=1024
