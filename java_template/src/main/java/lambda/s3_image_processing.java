@@ -11,12 +11,11 @@ import java.awt.image.BufferedImage;
 import java.awt.image.ConvolveOp;
 import java.awt.image.Kernel;
 import java.awt.image.RescaleOp;
-import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-public class S3ImageProcessor {
+public class s3_image_processing {
 
     private static final S3Client s3Client = S3Client.builder().build();
 
