@@ -1,0 +1,7 @@
+{
+ "function": "Claude_S3ImageProcessor_EdgeEnhancement",
+ "platform": "AWS Lambda",
+ "source": "../java_template",
+ "endpoint": ""
+}
+

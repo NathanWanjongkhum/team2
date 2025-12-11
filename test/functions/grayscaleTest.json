@@ -1,0 +1,7 @@
+{
+ "function": "Claude_S3ImageProcessor_Grayscale",
+ "platform": "AWS Lambda",
+ "source": "../java_template",
+ "endpoint": ""
+}
+
