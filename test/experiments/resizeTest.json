@@ -8,8 +8,8 @@
         { "newWidth": 1024, "newHeight": 1024, "inputBucket": "team2-test-images", "outputBucket": "team2-test-output-images", "inputImage": "5mb_image.jpg", "outputImage": "5mb_image_resize.jpg" }
     ],
 
-    "runs": 10,
-    "threads": 10,
+    "runs": 50,
+    "threads": 50,
     "iterations": 1,
     "sleepTime": 5,
     "randomSeed": 42,

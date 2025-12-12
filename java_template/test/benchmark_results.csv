@@ -1,0 +1,13 @@
+run,image,processor,duration_seconds
+1,10kb_image.jpg,Resize,1.635
+1,10kb_image.jpg,Grayscale,1.227
+1,10kb_image.jpg,EdgeEnhancement,1.120
+1,10kb_image.jpg,ContrastEnhancement,1.128
+1,100kb_image.jpg,Resize,3.582
+1,100kb_image.jpg,Grayscale,2.349
+1,100kb_image.jpg,EdgeEnhancement,3.173
+1,100kb_image.jpg,ContrastEnhancement,2.650
+1,5mb_image.jpg,Resize,14.342
+1,5mb_image.jpg,Grayscale,13.410
+1,5mb_image.jpg,EdgeEnhancement,15.996
+1,5mb_image.jpg,ContrastEnhancement,15.947
